@@ -5,13 +5,13 @@
 class Bonya < Formula
   desc "Command-line interface for the Bonya API"
   homepage "https://bonya.ai"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.bonya.ai/releases/v0.2.0/bonya-darwin-amd64", using: :nounzip
-      sha256 "39de677e23b3ddccc1beed22032821a1a9439ab9592f1bb148c852ffa59adcb8"
+      url "https://get.bonya.ai/releases/v0.3.0/bonya-darwin-amd64", using: :nounzip
+      sha256 "0ce10e0e6cd4eca562f91d41d9dc347342bf770dcbfaf2737ee062bc9b471f3c"
 
       def install
         bin.install "bonya-darwin-amd64" => "bonya"
@@ -19,8 +19,8 @@ class Bonya < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://get.bonya.ai/releases/v0.2.0/bonya-darwin-arm64", using: :nounzip
-      sha256 "c2e699862e7e94a81dc7fb64f13979e52685462a323aeec7b58f45c95756060c"
+      url "https://get.bonya.ai/releases/v0.3.0/bonya-darwin-arm64", using: :nounzip
+      sha256 "9e4879f247a90ba2767281f552948be0801234f2dbdd0cc44021fa2fcf7aec0c"
 
       def install
         bin.install "bonya-darwin-arm64" => "bonya"
@@ -31,8 +31,8 @@ class Bonya < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://get.bonya.ai/releases/v0.2.0/bonya-linux-amd64", using: :nounzip
-      sha256 "220d9acfd09dd695a6b669ba3bcdc3999bc7849b9988081b2b1ae3fd47f00401"
+      url "https://get.bonya.ai/releases/v0.3.0/bonya-linux-amd64", using: :nounzip
+      sha256 "249b1d8d3fcd3f77d43d2ea46a3b81864ba315d34d9a4c19804e3bf83307687e"
 
       def install
         bin.install "bonya-linux-amd64" => "bonya"
@@ -40,8 +40,8 @@ class Bonya < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://get.bonya.ai/releases/v0.2.0/bonya-linux-arm64", using: :nounzip
-      sha256 "84880a373756c442d795cb8cdce3aa55a8f5796b5ae9377d41acfb58813d3bb1"
+      url "https://get.bonya.ai/releases/v0.3.0/bonya-linux-arm64", using: :nounzip
+      sha256 "bff6f08ccc69bb7d85530f647bdb93197293e06f4654a3366f414f079f28358a"
 
       def install
         bin.install "bonya-linux-arm64" => "bonya"
